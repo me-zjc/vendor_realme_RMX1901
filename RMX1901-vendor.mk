@@ -1449,8 +1449,6 @@ PRODUCT_PACKAGES += \
     SoterService \
     CACertService \
     CneApp \
-    DaxUI \
-    daxService \
     IWlanService \
     TimeService \
     PowerOffAlarm \
